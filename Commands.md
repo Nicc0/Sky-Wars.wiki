@@ -30,6 +30,6 @@ If you want, you can change main aliases for this command in *plugin.yml*
 *You can edit permissions in the config.
 
 ### See Also
-* [List of all Commands](https://github.com/Nicc0/Snake-Parkour/wiki/Permissions)
+* [Map Guide](https://github.com/Nicc0/Sky-Wars/wiki/Map-Guide)
 * [Setup](https://github.com/Nicc0/Sky-Wars/wiki/Setup)
 
