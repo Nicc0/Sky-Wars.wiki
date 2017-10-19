@@ -11,5 +11,5 @@ Now you can create your first map. If you don't know how... [Click here](./Creat
 
 ### See also
 
-* [Creating Map Guide](./Creating-Map-Guide)
+* [Map Guide](https://github.com/Nicc0/Sky-Wars/wiki/Map-Guide)
 * [List of all Commands](./Commands)
