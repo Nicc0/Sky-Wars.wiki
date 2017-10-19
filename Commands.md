@@ -31,5 +31,5 @@ If you want, you can change main aliases for this command in *plugin.yml*
 
 ### See Also
 * [List of all Commands](https://github.com/Nicc0/Snake-Parkour/wiki/Permissions)
-* [Creating Map Guide](https://github.com/Nicc0/Snake-Parkour/wiki/Creating-Map-Guide)
+* [Setup](https://github.com/Nicc0/Sky-Wars/wiki/Setup)
 
