@@ -7,7 +7,7 @@
 5. You can edit messages.yml if you want.
 6. Enjoy! :smiley: 
 
-Now you can create your first map. If you don't know how... [Click here](./Creating-Map-Guide#how-to-create-map)!
+Now you can create your first map. If you don't know how... [Click here](./Map-Guide)!
 
 ### See also
 
