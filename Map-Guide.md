@@ -25,5 +25,5 @@
 Remember, you can always check current map status using command `/sw info`.
 
 ### See Also
-* [List of all Commands](./Commands)
-* [List of all Permissions](./Permissions)
+* [List of all Commands](https://github.com/Nicc0/Sky-Wars/wiki/Commands)
+* [List of all Permissions](https://github.com/Nicc0/Sky-Wars/wiki/Commands)
