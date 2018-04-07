@@ -1,7 +1,7 @@
 <center><img alt="SnakeParkour Header" src="https://i.imgur.com/vja3BKY.png"></center>
 
 1. Download plugin from our resource page on www.spigotmc.org
-2. Drag and drop LeakSkyWars.jar (and LeakSigns.jar - optional) into your plugins directory​.
+2. Drag and drop LeakSkyWars.jar into your plugins directory​.
 3. Start server for creating default configurations.
 4. Configure the plugin according to your needs.
 5. You can edit messages.yml if you want.
