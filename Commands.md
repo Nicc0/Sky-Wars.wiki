@@ -18,7 +18,7 @@ If you want, you can change main aliases for this command in *plugin.yml*
 | `list`                         | *Displays list of all maps*           | skywars.list   |
 | `leave`                        | *Leaves the game*                     | skywars.leave  |
 | `join <map-name>`              | *Joins the game*                      | skywars.join   |
-| `create <map-name>`            | *Creating new map*                    | skywars.create |
+| `create <map-name> solonormal` | *Creating new map*                    | skywars.create |
 | `setroom <map-name>`           | *Creating a waiting room for the map* | skywars.create |
 | `addspawn <map-name>`          | *Adding spawn to the map*             | skywars.create |
 | `tool chest [map-name]`        | *Gives an item for selection*         | skywars.create |
