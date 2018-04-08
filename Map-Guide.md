@@ -5,7 +5,7 @@
 `<argument>` - Required.  
 `[argument]` - Optional.
 
-1. Create map using `/sw create <name>` command.
+1. Create map using `/sw create <name> solonormal` command.
    * Now you can use other "create" commands.
 2. Get the wand item using `/sw tool wand` command.
    * Mark the corners of the waiting room using the tool.
