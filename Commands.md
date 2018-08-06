@@ -21,8 +21,8 @@ If you want, you can change main aliases for this command in *plugin.yml*
 | `create <map-name> solonormal` | *Creating new map*                    | skywars.create |
 | `setroom <map-name>`           | *Creating a waiting room for the map* | skywars.create |
 | `addspawn <map-name>`          | *Adding spawn to the map*             | skywars.create |
-| `tool'                         | *Gives an item for selection*         | skywars.create |
-| `chest'                        | *Activates the chest mode*            | skywars.create |
+| `tool`                         | *Gives an item for selection*         | skywars.create |
+| `chest`                        | *Activates the chest mode*            | skywars.create |
 | `npc (delete <id>)`            | *Creating new NPC*                    | skywars.create |
 | `toggle <map-name>`            | *Enables or disables the map*         | skywars.toggle |
 | `save <map-name>`              | *Saves the map*                       | skywars.save   |
