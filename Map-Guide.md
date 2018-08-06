@@ -13,7 +13,7 @@
    * Players will be teleported there after join.
 4. Go to cage above skywar island and type `/sw addspawn <name>`.
    * You need to set more than 3 spawns.
-5. You can add chests using `sw chest` command.
+5. You can add chests using `/sw chest` command.
    * Add a chest by clicking on it. You have to choose chest type.
 6. You need to enable your arena now using `/sw toggle <name>` command.
 7. Now you can save your map using `/sw save <name>` command.
