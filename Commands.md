@@ -26,7 +26,7 @@ If you want, you can change main aliases for this command in *plugin.yml*
 | `npc (delete <id>)`            | *Creating new NPC*                    | skywars.create   |
 | `toggle <map-name>`            | *Enables or disables the map*         | skywars.toggle   |
 | `save <map-name>`              | *Saves the map*                       | skywars.save     |
-| `teleport <world>`             | *Teleport to the game world           | skywars.teleport |
+| `teleport <world>`             | *Teleport to the game world*          | skywars.teleport |
 
 #### Adnotation to permissions
 *You can edit permissions in the config.
